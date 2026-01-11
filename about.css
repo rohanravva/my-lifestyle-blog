@@ -1,0 +1,51 @@
+.about {
+    display: flex;
+    padding: 50px;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.about img {
+    width: 300px;
+}
+
+.about .text {
+    padding: 100px;
+    text-align: left;
+    font-size: 20px;
+}
+
+.about .text h1 {
+    font-size: 40px;
+}
+
+.contact {
+    background: #a9b9ad;
+    padding: 100px;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icons i {
+    width: 40px;
+    height: 40px;
+    border: 1px solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.icons i:hover {
+    background: white;
+    color: #6b806b;
+}
+
